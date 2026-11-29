@@ -2,15 +2,15 @@ VERIFICATION
 Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
-The installer has been downloaded from their official download link listed on <https://github.com/ytdl-org/ytdl-nightly/releases/tag/2026.11.06>
+The installer has been downloaded from their official download link listed on <https://github.com/ytdl-org/ytdl-nightly/releases/tag/2026.11.29>
 and can be verified like this:
 
-1. Download <https://github.com/ytdl-org/ytdl-nightly/releases/download/2026.11.06/youtube-dl.exe>
+1. Download <https://github.com/ytdl-org/ytdl-nightly/releases/download/2026.11.29/youtube-dl.exe>
 2. Then use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: sha512
-  checksum: 98e0a36ce270ffc3a9bef3f0cf56f98210d8635ffba945658f2efca008eea3d58f3a5049af9ff4b75d61168aa3173c60b6d1731266435b5569f6e32ad006f11b
+  checksum: 4d9f29e1d14a5c1941070a412f0630a7e0e676d5020c4436df99f1d517c0fd11898855aa790cda37c78c19352553920dbdd0b0322e7b9f592ff2eb136759525c
 
 File 'LICENSE.txt' is obtained from <https://github.com/rg3/youtube-dl/blob/b7769a05eca3611e492f7a75f1c40cddd2019ef1/LICENSE>
