@@ -79,7 +79,7 @@ function Get-FileSha256 {
     [string]$Path
   )
 
-  (Get-FileHash -Path $Path -Algorithm SHA256).Hash
+  (Get-FileHash -LiteralPath $Path -Algorithm SHA256 -ErrorAction Stop).Hash
 }
 
 function global:au_BeforeUpdate {
@@ -87,22 +87,28 @@ function global:au_BeforeUpdate {
   $downloadPath64 = Join-Path $env:TEMP "googlechrome64-$PID.msi"
 
   try {
-    Invoke-WebRequest -UseBasicParsing -Method Get -Uri $Latest.URL64 -OutFile $downloadPath64
-    $msiVersion = Get-MsiProductVersion -MsiPath $downloadPath64
+    Invoke-WebRequest -UseBasicParsing -Method Get -Uri $Latest.URL64 -OutFile $downloadPath64 -ErrorAction Stop
+    $msiVersion64 = Get-MsiProductVersion -MsiPath $downloadPath64
 
-    if ($Latest.RemoteVersion -ne $msiVersion) {
-      throw "Version mismatch: API returned '$($Latest.RemoteVersion)' but MSI contains '$msiVersion'."
+    if ($Latest.RemoteVersion -ne $msiVersion64) {
+      throw "Version mismatch: API returned '$($Latest.RemoteVersion)' but the 64-bit MSI contains '$msiVersion64'."
     }
 
-    $Latest.RemoteVersion = $msiVersion
-    $Latest.Checksum64 = Get-FileSha256 -Path $downloadPath64
+    Invoke-WebRequest -UseBasicParsing -Method Get -Uri $Latest.URL32 -OutFile $downloadPath32 -ErrorAction Stop
+    $msiVersion32 = Get-MsiProductVersion -MsiPath $downloadPath32
 
-    Invoke-WebRequest -UseBasicParsing -Method Get -Uri $Latest.URL32 -OutFile $downloadPath32
-    $Latest.Checksum32 = Get-FileSha256 -Path $downloadPath32
+    if ($Latest.RemoteVersion -ne $msiVersion32) {
+      throw "Version mismatch: API returned '$($Latest.RemoteVersion)' but the 32-bit MSI contains '$msiVersion32'."
+    }
+
+    $checksum64 = Get-FileSha256 -Path $downloadPath64
+    $checksum32 = Get-FileSha256 -Path $downloadPath32
+    $Latest.Checksum64 = $checksum64
+    $Latest.Checksum32 = $checksum32
   }
   finally {
-    Remove-Item -Path $downloadPath32 -Force -ErrorAction SilentlyContinue
-    Remove-Item -Path $downloadPath64 -Force -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath $downloadPath32 -Force -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath $downloadPath64 -Force -ErrorAction SilentlyContinue
   }
 }
 
