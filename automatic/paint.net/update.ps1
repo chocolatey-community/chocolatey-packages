@@ -18,6 +18,8 @@ function global:au_BeforeUpdate {
   Set-Alias -Name 7z -Value $Env:chocolateyInstall\tools\7z.exe
   7z e tools\*.zip -otools *.msi -r -y
   Remove-Item tools\*.zip -ea 0
+  # The MSI name inside the zip does not always match the zip name, so use the extracted file
+  $Latest.FileNameMsi64 = Get-ChildItem tools\*.msi | Select-Object -First 1 -ExpandProperty Name
 }
 
 function global:au_GetLatest {
@@ -26,7 +28,6 @@ function global:au_GetLatest {
     @{
         Version = $LatestRelease.tag_name.TrimStart("v")
         Url64   = $LatestRelease.assets | Where-Object {$_.name -match 'paint.net.+.winmsi.x64.zip'} | Select-Object -ExpandProperty browser_download_url
-        FileNameMsi64  = $LatestRelease.assets | Where-Object {$_.name -match 'paint.net.+.winmsi.x64.zip'} | Select-Object -ExpandProperty Name | ForEach-Object {$_ -replace "zip","msi"}
       }
 }
 
