@@ -3,13 +3,13 @@
 
 $packageArgs = @{
   packageName = $env:ChocolateyPackageName
-  url         = 'https://github.com/brave/brave-browser/releases/download/v1.100.62/BraveBrowserStandaloneSilentSetup32.exe'
-  checksum    = '5D3F88B1727F2769836F6A52112D5E94B561AE96DBC101B71DEFAD14D93D2F42'
+  url         = 'https://github.com/brave/brave-browser/releases/download/v1.102.61/BraveBrowserStandaloneSilentBetaSetup32.exe'
+  checksum    = 'C0D0DDD0CFC7FB3D224932FE98B5538AB2A7795519830F2D634D101051C71258'
   checksumType= 'sha256'
-  file64      = "$toolsPath\BraveBrowserStandaloneSilentSetup.exe"
+  file64      = "$toolsPath\BraveBrowserStandaloneSilentBetaSetup.exe"
 }
 
-[version]$softwareVersion = '1.100.62'
+[version]$softwareVersion = '1.102.61'
 
 Write-Host "Checking already installed version..."
 $installedVersion = Get-InstalledVersion
