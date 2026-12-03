@@ -23,11 +23,11 @@ function global:au_SearchReplace {
 
 function global:au_GetLatest {
     $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
-    $download_page.Links | ? href -Match "$($versionPattern)/$" | % href | Select -First 1 | Out-Null
+    $download_page.Links | Where-Object href -Match "$($versionPattern)/$" | ForEach-Object href | Select-Object -First 1 | Out-Null
     $version = $Matches[1]
 
     $download_page = Invoke-WebRequest -Uri "$($releases + $version)/windows/" -UseBasicParsing
-    $url = $download_page.Links | ? href -Match "$($filePattern)/download" | % href | Select -First 1
+    $url = $download_page.Links | Where-Object href -Match "$($filePattern)/download" | ForEach-Object href | Select-Object -First 1
 
     @{
         Version  = $version
