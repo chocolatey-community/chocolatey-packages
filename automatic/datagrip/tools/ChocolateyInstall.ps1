@@ -16,8 +16,8 @@ if ($pp.InstallDir) {
 $arguments              = @{
     packageName         = $env:ChocolateyPackageName
     softwareName        = 'JetBrains DataGrip*'
-    url                 = 'https://download.jetbrains.com/datagrip/datagrip-2026.3.0.1.exe'
-    checksum            = '9c56b4eb22c0d4ec158ce2dedc00986060509ec59b4f8a824193e09bfd25c89b'
+    url                 = 'https://download.jetbrains.com/datagrip/datagrip-2026.3.1.exe'
+    checksum            = 'd65d88b41944523808177080d4467a5d380288c4b0876387e8d0c2e362522f23'
     fileType            = 'exe'
     checksumType        = 'sha256'
     silentArgs          = $silentArgs
