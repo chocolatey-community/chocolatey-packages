@@ -5,12 +5,12 @@ in verifying that this package's contents are trustworthy.
 The installer has been downloaded from their official download link listed on <>
 and can be verified like this:
 
-1. Download <https://cdn1.waterfox.net/waterfox/releases/6.7.9/WINNT_x86_64/Waterfox%20Setup%206.7.9.exe>
+1. Download <https://cdn1.waterfox.net/waterfox/releases/6.7.10/WINNT_x86_64/Waterfox%20Setup%206.7.10.exe>
 2. Then use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: sha256
-  checksum: AF22007154E320157DD360D3D6C6907826D7147495CC29251A216F54A9D00788
+  checksum: E56BF5A9D7869B8DBC821BC82D6A2EABE9C27EADFEC31DA48A623E51BC3D6212
 
 File 'LICENSE.md' is obtained from <https://github.com/MrAlex94/Waterfox/blob/1bc2fb60abf0fa173b69ca94f660115d76f09f4f/LICENSE>
