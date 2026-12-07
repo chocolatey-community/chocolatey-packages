@@ -7,9 +7,9 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://sqlite.org/2026/sqlite-dll-win-x86-3540100.zip
-   x64: https://sqlite.org/2026/sqlite-dll-win-x64-3540100.zip
-   Toolsx64: https://sqlite.org/2026/sqlite-tools-win-x64-3540100.zip
+   x32: https://sqlite.org/2026/sqlite-dll-win-x86-3550000.zip
+   x64: https://sqlite.org/2026/sqlite-dll-win-x64-3550000.zip
+   Toolsx64: https://sqlite.org/2026/sqlite-tools-win-x64-3550000.zip
 
    to download the files.
 
@@ -17,9 +17,9 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 431CC1F1E1B8EFFFB2F99B534B89DCACB07416FC1BC9F1110C1A01E643632BED
-   checksum64: F436F53AD8F965AF43F3817B42C99C0689E6787F6B7ACE208FE38DAB7FFC4971
-   checksumTools64: FB20997ADE5583A5FBF1E36DB7BC3C82C9416B3F314F16961E1572AA4E49487D
+   checksum32: 21AB280AAFEB868B02778D38254DDD942BEE70C2129D744604E13EC4E0B59EF0
+   checksum64: 7A33322371A02704554EACE07EEB93D05F424533BD58CA4208C982D944E5E046
+   checksumTools64: DC37D68B0009281E489531DBD76B078161E5D002A08056EC4F79E6E31542EBFE
 
 File 'license.txt' is obtained from the following URL (and converted to markdown):
    http://www.sqlite.org/copyright.html

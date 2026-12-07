@@ -4,11 +4,11 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 The embedded software have been downloaded from the listed download
-location on <https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.1>
+location on <https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.3>
 and can be verified by doing the following:
 
 1. Download the following:
-  software: <https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.1/openshift-client-windows-5.0.1.zip>
+  software: <https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.3/openshift-client-windows-5.0.3.zip>
 
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
@@ -17,6 +17,6 @@ and can be verified by doing the following:
 3. The checksums should match the following:
 
   checksum type: 
-  checksum: C7F70E906DDD542D74F342810617F089D5B74E8753F7515E5324B34F868740B0
+  checksum: 6823F8B3BDE8CCE5A640C0881D0576C51FACAAC429523C99377A5D2F60F9A8E8
 
 The file 'LICENSE.txt' has been obtained from <https://github.com/openshift/origin/blob/6366485d06c43fd526899510f02582484da25519/LICENSE>
