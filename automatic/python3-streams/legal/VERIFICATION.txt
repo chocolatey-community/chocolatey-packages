@@ -9,8 +9,8 @@ and can be verified by doing the following:
 
 1. Go to
 
-   x32: https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe
-   x64: https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+   x32: https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe
+   x64: https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe
 
    to download the installer.
 
@@ -18,8 +18,8 @@ and can be verified by doing the following:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: A1040151C8AF7A31DCFA3D4DA2648040806DFE86050622166CBEBC7747F23027
-   checksum64: 06E225A228191B0F4D1DCF6905FBB21BF9F6970D13A2EC63137AB9BEE76F15AA
+   checksum32: 79A2DC0EBE9622D908AE311CAB018E692E533066539385D80339534D6418A484
+   checksum64: FE13FF24929B14629D05DF373260205465162C847E940ECD00AFE7A30B182403
 
 The file 'LICENSE.txt' has been obtained from Python 3.15 Documentation archive <https://docs.python.org/3.15/archives/python-3.15-docs-text.zip>
 and can also be found at <https://docs.python.org/3.15/license.html>.
