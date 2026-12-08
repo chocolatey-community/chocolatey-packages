@@ -26,6 +26,7 @@ body:
         Do mind that versions older than the latest version that was available 1 year ago will not be supported.
       multiple: true
       options:
+        - 2.8.0
         - 2.7.5
         - 2.7.4
         - 2.7.3
@@ -33,7 +34,6 @@ body:
         - 2.7.1
         - 2.7.0
         - 2.6.0
-        - 2.5.1
         - Other (note in the comments)
     validations:
       required: true
