@@ -5,11 +5,11 @@ in verifying that this package's contents are trustworthy.
 The embedded software have been downloaded from GitHub and can be verified like this:
 
 1. Download the following zips:
-  32-Bit: <https://github.com/vim/vim-win32-installer/releases/download/v9.2.1479/gvim_9.2.1479_x86.zip>
-  64-Bit: <https://github.com/vim/vim-win32-installer/releases/download/v9.2.1479/gvim_9.2.1479_x64.zip>
+  32-Bit: <https://github.com/vim/vim-win32-installer/releases/download/v9.2.1491/gvim_9.2.1491_x86.zip>
+  64-Bit: <https://github.com/vim/vim-win32-installer/releases/download/v9.2.1491/gvim_9.2.1491_x64.zip>
 2. You can use one of the following methods to obtain the SHA256 checksum:
   - Use powershell function 'Get-FileHash'
   - Use Chocolatey utility 'checksum.exe'
 
-  checksum32: 27AEA13B876C8013A2E2C690F776CE40F30F9480004351E2B5B99DDF8DFB21C9
-  checksum64: 032D446EFC985D06EEF02F58B166A195A06F778256302E6B88088C27C751D3EE
+  checksum32: 769BCEC0E31D83233A7387AD7DEE07658183F821448760CE8C7D74CFC5909A32
+  checksum64: C93BD8A994A0A82B1B49DF7EC5E7777BB2F60EE43C9408CA1E8317DC208B21EA
