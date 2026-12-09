@@ -6,11 +6,11 @@ The installer/archive has been downloaded from the authors official download lin
 and can be verified using the following:
 
 1. Download the following installers/archives
-   - 64-Bit: <https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi>
+   - 64-Bit: <https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi>
 2. Use one of the following methods to obtain the checksum
    - Use powershell function 'Get-FileHash'
    - Use chocolatey utility 'checksum.exe'
 3. Verify the downloaded installers/archives matches the following SHA256 checksum:
-   - 64-Bit Checksum: <15733229F9D24A1F152926EC7FE0ECDE91060DF53F260EEF24DDCB24767237C5>
+   - 64-Bit Checksum: <602CBDABC96EEE5791CE5240C335D93932787CE746D35A48016AC16DDD734CA4>
 
 Additionally, the included 'LICENSE.txt' have been obtained from <https://github.com/nodejs/node/blob/03023fa7ae060c082a014f792d5d1f481a599460/LICENSE>.
