@@ -6,14 +6,14 @@ The zip file have been downloaded from the github release page on <https://githu
 and can be verified like this:
 
 1. Download the following:
-  32-bit zip file: <https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win32.zip>
-  64-bit zip file: <https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip>
+  32-bit zip file: <https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win32.zip>
+  64-bit zip file: <https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip>
 2. You can use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: sha256
-  checksum32: 031777688173E6414CFAEAD74DA4C16D7CF2DA490BCA4E0D0C2458008587F105
-  checksum64: F0C128DC0D8492ECEECE83BB459A4C0E316764B929FFBF1AA416357FD644EDD3
+  checksum32: 64001AE7D7AB23245E11E6583528328704ED6644E6CEE47024233CE628CE2B61
+  checksum64: 52C6D9C7E3172F1B4FDD4FE4701F6F743ACD95A0CB8CBC8D780CF540CE98EC54
 
 File 'LICENSE' is obtained from <https://github.com/protocolbuffers/protobuf/blob/master/LICENSE>
