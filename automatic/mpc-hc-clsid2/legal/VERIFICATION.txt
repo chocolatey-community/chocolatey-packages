@@ -3,19 +3,19 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 The embedded software have been downloaded from the listed download
-location on <https://github.com/clsid2/mpc-hc/releases/tag/2.8.5>
+location on <https://github.com/clsid2/mpc-hc/releases/tag/2.8.6>
 and can be verified by doing the following:
 
 1. Download the following:
-  32-Bit software: <https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x86.exe>
-  64-Bit software: <https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe>
+  32-Bit software: <https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x86.exe>
+  64-Bit software: <https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum32: C54E39C54AA1B18989EAAF728DAFFEB02C8CF91AAF96CE4A06B6ED2682F1D098
-  checksum64: EF3B3273130F5E4312E608DE0253BDC3B96187EF73655603719812973649437E
+  checksum32: C5CCF1B242B903258385E789CADCD2C3E0423760F92092CAF22BF84D58667384
+  checksum64: 12163AEEC51D62F8A2FA24ABEA08FF4FA38B4030BCF558241953D944594F25A9
 
 The file 'LICENSE.txt' has been obtained from <https://www.gnu.org/licenses/gpl.txt>
