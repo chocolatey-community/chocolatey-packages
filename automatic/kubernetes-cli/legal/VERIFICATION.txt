@@ -8,8 +8,8 @@ location on <https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHAN
 and can be verified by doing the following:
 
 1. Download the following:
-  32-bit software: <https://dl.k8s.io/v1.37.3/kubernetes-client-windows-386.tar.gz>
-  64-bit software: <https://dl.k8s.io/v1.37.3/kubernetes-client-windows-amd64.tar.gz>
+  32-bit software: <https://dl.k8s.io/v1.37.4/kubernetes-client-windows-386.tar.gz>
+  64-bit software: <https://dl.k8s.io/v1.37.4/kubernetes-client-windows-amd64.tar.gz>
 
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
@@ -18,7 +18,7 @@ and can be verified by doing the following:
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum32: 5E3C8FC11AB29CAFB2A35B76C7FC648AEB1A3C61DB8B02E8D41147ED04458CCA
-  checksum64: 60B0BC96F94CB1D0CEC763AA71DC14739F8E18BC5567DD2C49C064854B3673AE
+  checksum32: 433996E2EB0BA7502B1ED3D87ABA553CD149F25FBBA942F6A7373B13D287D2FF
+  checksum64: 9EDD486E43CCBC68A853AA0DF875EBFF5385ED299653AA5862943D86239042F0
 
 File 'LICENSE.txt' is obtained from <https://github.com/kubernetes/kubernetes/blob/d30db1f9a915aa95402e1190461469a1889d92be/LICENSE>

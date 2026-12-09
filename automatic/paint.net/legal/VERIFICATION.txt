@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.winmsi.x64.zip
+   x64: https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.winmsi.x64.zip
 
    to download the installer.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 0DFB8E8085406DB2A397384ECE7454C9D0ACB034B0F82567759F2A3409F4927E
+   checksum64: 7669A5579DA47DC9DD3094AFFE9E92E3C923A92018A5D231A0BD1BC8A5FF1D53
 
 File 'license.txt' is obtained from:
    https://www.getpaint.net/license.html
