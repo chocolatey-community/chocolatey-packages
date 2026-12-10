@@ -55,7 +55,7 @@ Developers will use this tool to submit their applications for use with WinGet.
         <!-- =============================== -->
         <!-- Specifying dependencies and version ranges? https://docs.nuget.org/create/versioning#specifying-version-ranges-in-.nuspec-files -->
         <dependencies>
-        <dependency id="dotnet-6.0-runtime" version="6.0.16" />
+        <dependency id="dotnet-9.0-runtime" version="9.0.15" />
         <!-- <dependency id="" version="[_MIN_VERSION_INCLUSIVE, MAX_VERSION_INCLUSIVE]" /> -->
         <!-- <dependency id="" version="[_MIN_VERSION_INCLUSIVE, MAX_VERSION_EXCLUSIVE)" /> -->
         <!-- <dependency id="" /> -->
