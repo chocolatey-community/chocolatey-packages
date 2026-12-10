@@ -6,13 +6,13 @@ The embedded software have been downloaded from the listed download
 location on <https://www.displayfusion.com/Download/>
 and can be verified by doing the following:
 
-1. Download the following <https://binaryfortressdownloads.com/Download/BFSFiles/101/DisplayFusionSetup-12.2-Beta8.exe>
+1. Download the following <https://binaryfortressdownloads.com/Download/BFSFiles/101/DisplayFusionSetup-12.2.exe>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum: 5B02AD519E114737B13E4C447DF3A664693103508F713FEC4FB1F25BFC0C4B0E
+  checksum: 54F04D82F807AD07F79B480E27E11E94713303BF24BBD9F7981093A883F6E327
 
 The file 'LICENSE.txt' has been obtained from <https://www.displayfusion.com/License/>

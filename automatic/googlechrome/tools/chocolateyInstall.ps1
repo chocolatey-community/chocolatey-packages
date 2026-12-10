@@ -1,7 +1,7 @@
 ﻿$toolsPath = Split-Path $MyInvocation.MyCommand.Definition
 . $toolsPath\helpers.ps1
 
-$version = '159.0.8154.59'
+$version = '160.0.8195.19'
 if ($version -eq (Get-ChromeVersion)) {
   Write-Host "Google Chrome $version is already installed."
   return
@@ -12,8 +12,8 @@ $packageArgs = @{
   fileType               = 'MSI'
   url                    = 'https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise.msi'
   url64bit               = 'https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi'
-  checksum               = '54f7e72fca6918ad521b5ade676f4631fb8cf274374d34420b0b6257b353b7de'
-  checksum64             = 'e2203d4eb872e45ab6ccae4e83a4835be62b79a9a9da63fd2446b108628af86e'
+  checksum               = '565694d66868c0a0aeda4b34fb6aba783d820f8b33ad46999324a715ddbff9bd'
+  checksum64             = 'c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a'
   checksumType           = 'sha256'
   checksumType64         = 'sha256'
   silentArgs             = "/quiet /norestart /l*v `"$($env:TEMP)\$($env:chocolateyPackageName).$($env:chocolateyPackageVersion).MsiInstall.log`""

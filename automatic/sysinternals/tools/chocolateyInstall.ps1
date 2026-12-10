@@ -9,7 +9,7 @@ Write-Host "Sysinternals Suite is going to be installed in '$installDir'"
 $packageArgs = @{
   packageName    = 'sysinternals'
   url            = 'https://download.sysinternals.com/files/SysinternalsSuite.zip'
-  checksum       = 'e7f49d1f4477e416b3051636dc44929b20ae025b46a1ee4cd8c1f1e869af6ae6'
+  checksum       = 'd1c741b4cadd6ef7534baaf0a08a750eb34d00e4c7b4fc4daf0b88effc1d4f9f'
   checksumType   = 'sha256'
   unzipLocation  = $installDir
 }
@@ -18,7 +18,7 @@ Accept-Eula
 if ($installDir -ne $toolsPath) { Install-ChocolateyPath $installDir }
 if (Is-NanoServer) {
   $packageArgs.url = 'https://download.sysinternals.com/files/SysinternalsSuite-Nano.zip'
-  $packageArgs.checksum = 'bec205d99842d6a1268e4e71301583640cb481258fe27c606a6de0e1e375b8a4'
+  $packageArgs.checksum = '3fe85d27581f5b44bc273b0b54f66058825d04810f218df3f32634078723ab6c'
  }
 
 $old_path = 'c:\sysinternals'
