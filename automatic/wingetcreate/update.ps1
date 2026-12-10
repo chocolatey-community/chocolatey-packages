@@ -1,6 +1,4 @@
-#import-module au
-
-. $PSScriptRoot\..\..\scripts\all.ps1
+﻿Import-Module Chocolatey-AU
 
 $repoOwner = 'microsoft'
 $repoName = 'winget-create'
@@ -32,7 +30,7 @@ function global:au_AfterUpdate {
 
 function global:au_GetLatest {
 
-    $release = Get-GitHubRelease -OwnerName $repoOwner -RepositoryName $repoName -Latest
+    $release = Get-GitHubRelease -Owner $repoOwner -Name $repoName
     $version = $release.tag_name
     if ($version.StartsWith('v')) {
         $version = $version.Substring(1)    # skip over 'v' in tag
@@ -49,7 +47,7 @@ function global:au_GetLatest {
     return @{
         Asset64        = $asset64
         URL64          = $asset64.browser_download_url
-        Version        = ([ChocolateyVersion]$version).ToString()
+        Version        = $version
         ReleaseNotes   = $releaseNotes
     }
 }
