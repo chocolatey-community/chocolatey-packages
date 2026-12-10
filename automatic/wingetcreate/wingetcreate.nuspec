@@ -17,14 +17,14 @@
         <docsUrl>https://github.com/microsoft/winget-create/blob/main/README.md</docsUrl>
         <bugTrackerUrl>https://github.com/microsoft/winget-create/issues</bugTrackerUrl>
         <tags>winget manifest wingetcreate</tags>
-        <summary>Command line wrapper for git that makes you better at GitHub.</summary>
-        <description>This is an Open Source tool designed to help developers create, update, and submit manifest files to the WinGet repository.
+        <summary>Command-line tool that helps developers create, update, and submit manifest files to the WinGet repository.</summary>
+        <description><![CDATA[This is an Open Source tool designed to help developers create, update, and submit manifest files to the WinGet repository.
 
 Developers will use this tool to submit their applications for use with WinGet.
 
 **NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.
-</description>
-        <releaseNotes></releaseNotes>
+]]></description>
+        <releaseNotes>https://github.com/microsoft/winget-create/releases</releaseNotes>
         <dependencies>
             <dependency id="dotnet-9.0-runtime" version="9.0.15" />
         </dependencies>

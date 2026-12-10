@@ -5,9 +5,6 @@ $repoName = 'winget-create'
 
 function global:au_SearchReplace {
     @{
-        "$($Latest.PackageName).nuspec" = @{
-            "(\<releaseNotes\>).*?(\</releaseNotes\>)" = "`${1}$([System.Web.HttpUtility]::HtmlEncode($Latest.ReleaseNotes))`$2"
-        }
         ".\tools\VERIFICATION.txt"      = @{
             "(^\s*64-bit URL:\s*)(.*)"           = "`$1$($Latest.URL64)"
             "(^\s*64-bit Checksum Type:\s*)(.*)" = "`$1$($Latest.ChecksumType64)"
@@ -25,7 +22,7 @@ function global:au_BeforeUpdate {
 }
 
 function global:au_AfterUpdate {
-    Set-DescriptionFromReadme -SkipFirst 2
+    Update-Metadata -key 'releaseNotes' -value $Latest.ReleaseNotes
 }
 
 function global:au_GetLatest {
