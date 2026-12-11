@@ -9,7 +9,7 @@ Write-Host "Sysinternals Suite is going to be installed in '$installDir'"
 $packageArgs = @{
   packageName    = 'sysinternals'
   url            = 'https://download.sysinternals.com/files/SysinternalsSuite.zip'
-  checksum       = 'd1c741b4cadd6ef7534baaf0a08a750eb34d00e4c7b4fc4daf0b88effc1d4f9f'
+  checksum       = 'bd7413705a4a7f09b8397f72719229323afee86811b0e44d7f54710110eea613'
   checksumType   = 'sha256'
   unzipLocation  = $installDir
 }
