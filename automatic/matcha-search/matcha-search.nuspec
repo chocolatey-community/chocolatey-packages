@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>matcha-search</id>
+    <version>1.1.15</version>
+    <title>Matcha Search</title>
+    <authors>Powerss1</authors>
+    <owners>chocolatey-community</owners>
+    <projectUrl>https://powerss1.github.io/matcha-search-releases/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/chocolatey-community/chocolatey-packages@master/icons/matcha-search.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[Matcha Search is a privacy-first web browser for Windows 10/11 (WPF shell over Microsoft Edge WebView2). No telemetry, no accounts, no sync; trackers are blocked at network level before they load (EasyList/EasyPrivacy), DNS-over-HTTPS and HTTPS-only are on by default, and updates verify a signed SHA-256 manifest before applying.
+
+Optional AI Agent Bridge: when enabled in settings, a loopback-only local bridge lets AI agents (Claude Code, Qoder, Codex, OpenClaw, Hermes) drive your visible Matcha window instead of a headless browser - actions are live-visible, sensitive steps (submit/pay/sign-in) pause for your in-browser approval, and you can stop the agent anytime.
+
+![screenshot](https://github.com/Powerss1/matcha-search-releases/raw/master/screenshots/home.png)
+
+## Notes
+
+- Closed-source freeware; a portable ZIP build is also published on the project site.
+]]></description>
+    <summary>Privacy-first Windows browser - no telemetry, no accounts, network-level tracker blocking, encrypted DNS.</summary>
+    <tags>matcha-search browser privacy tracker-blocking webview2 windows gui</tags>
+    <packageSourceUrl>https://github.com/chocolatey-community/chocolatey-packages/tree/master/automatic/matcha-search</packageSourceUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
