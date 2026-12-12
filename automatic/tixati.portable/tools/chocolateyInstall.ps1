@@ -4,10 +4,10 @@ $toolsPath = Split-Path $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName   = 'tixati.portable'
-  url           = 'https://download.tixati.com/tixati-3.44-1.win32-standalone.zip'
-  checksum      = 'e475df25da2f7f151467417164476388814f01ca99511ecf3d4ebdb45aa05aac'
-  url64         = 'https://download.tixati.com/tixati-3.44-1.win64-standalone.zip'
-  checksum64    = '161686f70282d8a6f50d13b16352f99de6d525702628afef64c5bf9285cc2f77'
+  url           = 'https://download.tixati.com/tixati-3.45-1.win32-standalone.zip'
+  checksum      = '95cbffd64b58266584ab2c14db957d453a57c982e8847d0b023efbaf4b114e0f'
+  url64         = 'https://download.tixati.com/tixati-3.45-1.win64-standalone.zip'
+  checksum64    = '5825cc164665ca0d5bcdcca1533c17c87d13fc4b7a2581e7b96735c82143c499'
   checksumType  = 'sha256'
   unzipLocation = $toolsPath
 }

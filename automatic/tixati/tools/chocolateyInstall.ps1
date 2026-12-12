@@ -5,16 +5,16 @@ if (Get-Process "Tixati*" -ErrorAction SilentlyContinue) {
 }
 
 $toolsDir   = Split-Path -parent $MyInvocation.MyCommand.Definition
-$fileName = 'tixati-3.44-1.install.exe'
+$fileName = 'tixati-3.45-1.install.exe'
 $dlDir = "$Env:TEMP\chocolatey\$($Env:ChocolateyPackageName)\$($Env:ChocolateyPackageVersion)"
 
 $packageArgs = @{
   packageName    = $Env:ChocolateyPackageName
   fileFullPath   = Join-path $dlDir $fileName
-  url            = 'https://download.tixati.com/tixati-3.44-1.win32-install.exe'
-  url64bit       = 'https://download.tixati.com/tixati-3.44-1.win64-install.exe'
-  checksum       = 'e055d34d16c26fecaa169ef8f55532b98d53140984d1b3dd60297417f6928a3c'
-  checksum64     = '7ac05efcc515d564e2c576693fb3110574ed62bbd02521b9621db4703f688c0f'
+  url            = 'https://download.tixati.com/tixati-3.45-1.win32-install.exe'
+  url64bit       = 'https://download.tixati.com/tixati-3.45-1.win64-install.exe'
+  checksum       = 'd7813822e2538ebee162ac80297215141613642a7bd44f63a6bdb15c099e77ba'
+  checksum64     = '3310145cc8181e1e7a3179fcec8d93787fc5a9b53be5cdad5c5eb3803472d316'
   checksumType   = 'sha256'
 }
 
