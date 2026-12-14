@@ -22,11 +22,11 @@ function Get-MergeTasks {
 $packageArgs = @{
   packageName    = "$env:ChocolateyPackageName"
   fileType       = 'exe'
-  url64bit       = 'https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/VSCodeSetup-x64-1.151.0-insider.exe'
+  url64bit       = 'https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/VSCodeSetup-x64-1.151.0-insider.exe'
 
   softwareName   = 'Microsoft Visual Studio Code Insiders'
 
-  checksum64     = '94e677f08947631ed203838139c1334182180935a72d9de4523343f9572b25a172154ec1e5d0ad61e09031200cbe8022986edbb04656f02c989e42409c5270c4'
+  checksum64     = '26616ce2a1cf980e9bf16148353bbcd49ad703ac1092049ef57c5dd1fec98433a63ce016c44f1803f2d354d579595522f9f17b3399acf1def2da0f561d8a7fa4'
   checksumType64 = 'sha512'
 
   silentArgs     = '/verysilent /suppressmsgboxes /mergetasks="{0}" /log="{1}\install.log"' -f (Get-MergeTasks), (Get-PackageCacheLocation)
