@@ -62,7 +62,7 @@ TortoiseGit provides a flexible mechanism to integrate any web based bug trackin
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <releaseNotes>https://tortoisegit.org/docs/releasenotes/#Release_2.19.3.0</releaseNotes>
     <dependencies>
-      <dependency id="vcredist2015" version="14.0.24215.20170201" />   <!-- https://github.com/chocolatey/chocolatey-coreteampackages/issues/807 -->
+      <dependency id="vcredist140" version="14.0.24215.1" />   <!-- https://github.com/chocolatey/chocolatey-coreteampackages/issues/2879 -->
     </dependencies>
   </metadata>
   <files>
