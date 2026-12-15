@@ -3,8 +3,8 @@
 $arguments          = @{
     packageName     = $env:ChocolateyPackageName
     softwareName    = 'VoiceBot'
-    url             = 'https://binaryfortressdownloads.com/Download/BFSFiles/123/VoiceBotSetup-4.1.exe'
-    checksum        = '42de3973bf1ceb20bc146dba8b5b63082986d40bf8dc351b272ab513675f5200'
+    url             = 'https://binaryfortressdownloads.com/Download/BFSFiles/123/VoiceBotSetup-4.1.1.exe'
+    checksum        = 'd49326a4828640d764ec1dc64d1ab2c645bdf55617ca0f0d71ee8421aa8985cc'
     fileType        = 'exe'
     checksumType    = 'sha256'
     silentArgs      = '/VERYSILENT /LAUNCHAFTER=0'
