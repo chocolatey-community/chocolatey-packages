@@ -19,8 +19,8 @@ New-Item -ItemType Directory -Force -Path $installDir
 $arguments              = @{
     packageName         = $env:ChocolateyPackageName
     softwareName        = 'WebStorm *'
-    url                 = 'https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.exe'
-    checksum            = '48551dc76a1b01903e9fadb0f079dbe82118b97bdc43c15b2a5fd27bcfaa2c09'
+    url                 = 'https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.exe'
+    checksum            = '1a2925b26a3ec473c9bf98d2b75ec217ad2484229b5af5cbcdfe2cc4295af749'
     fileType            = 'exe'
     checksumType        = 'sha256'
     silentArgs          = $silentArgs
