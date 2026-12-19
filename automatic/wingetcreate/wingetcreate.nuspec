@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+    <metadata>
+        <id>wingetcreate</id>
+        <version>1.2.6.0</version>
+        <packageSourceUrl>https://github.com/chocolatey-community/chocolatey-packages/tree/master/automatic/wingetcreate</packageSourceUrl>
+        <owners>chocolatey-community</owners>
+        <title>WinGet Manifest Creator</title>
+        <authors>Microsoft</authors>
+        <projectUrl>https://github.com/microsoft/winget-create</projectUrl>
+        <!-- IconUrl: Skip check -->
+        <copyright>Copyright 2023 Microsoft Corporation</copyright>
+        <licenseUrl>https://github.com/microsoft/winget-create/blob/main/LICENSE</licenseUrl>
+        <requireLicenseAcceptance>true</requireLicenseAcceptance>
+        <projectSourceUrl>https://github.com/microsoft/winget-create</projectSourceUrl>
+        <docsUrl>https://github.com/microsoft/winget-create/blob/main/README.md</docsUrl>
+        <bugTrackerUrl>https://github.com/microsoft/winget-create/issues</bugTrackerUrl>
+        <tags>winget manifest wingetcreate</tags>
+        <summary>Command-line tool that helps developers create, update, and submit manifest files to the WinGet repository.</summary>
+        <description><![CDATA[This is an Open Source tool designed to help developers create, update, and submit manifest files to the WinGet repository.
+
+Developers will use this tool to submit their applications for use with WinGet.
+
+**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.
+]]></description>
+        <releaseNotes>https://github.com/microsoft/winget-create/releases</releaseNotes>
+        <dependencies>
+            <dependency id="dotnet-9.0-runtime" version="9.0.15" />
+        </dependencies>
+    </metadata>
+    <files>
+        <file src="tools\**" target="tools" />
+    </files>
+</package>
