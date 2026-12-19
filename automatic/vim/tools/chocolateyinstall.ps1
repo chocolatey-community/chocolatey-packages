@@ -9,8 +9,8 @@ $installDir = Get-InstallDir
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $installDir
-  file          = "$toolsDir\gvim_9.2.1541_x86.zip"
-  file64        = "$toolsDir\gvim_9.2.1541_x64.zip"
+  file          = "$toolsDir\gvim_9.2.1547_x86.zip"
+  file64        = "$toolsDir\gvim_9.2.1547_x64.zip"
 }
 
 $installArgs = @{

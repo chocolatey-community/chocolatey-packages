@@ -8,10 +8,10 @@ $destinationFolder = GetInstallDirectory -toolsPath $toolsDir
 $packageArgs = @{
   PackageName  = 'tor-browser'
   FileType     = 'exe'
-  Url          = 'https://archive.torproject.org/tor-package-archive/torbrowser/15.0.22/tor-browser-windows-i686-portable-15.0.22.exe'
-  Url64        = 'https://archive.torproject.org/tor-package-archive/torbrowser/15.0.22/tor-browser-windows-x86_64-portable-15.0.22.exe'
-  Checksum     = 'b7fc24edcda8043105ab838592f154d12f56b406851d5e53dad47569377395bf'
-  Checksum64   = '1bca1c74798f6624e35ef6bd2713c51d92f71e51f2897d8f203991aa310476db'
+  Url          = 'https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-browser-windows-i686-portable-16.0.4.exe'
+  Url64        = 'https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-browser-windows-x86_64-portable-16.0.4.exe'
+  Checksum     = '9d0db0e5f4480ec22f7b27c1b8bd1c67201b24e18b39d575554bfef6c237c6c9'
+  Checksum64   = 'ef457b65ffcaeff5f5b54ca8e9c0feaf69e225dc1c571f508c6bf31472982578'
   ChecksumType = 'sha256'
   SilentArgs   = "/S","/D=$destinationFolder"
 }
