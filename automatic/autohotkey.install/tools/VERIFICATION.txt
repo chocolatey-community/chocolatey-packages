@@ -8,7 +8,7 @@ Package can be verified like this:
 1. Go to
 
    v1 x32: https://github.com/AutoHotkey/AutoHotkey/releases/download/v1.1.36.02/AutoHotkey_1.1.36.02_setup.exe
-   v2 x32: https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe
+   v2 x32: https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe
 
    to download the installer.
 
@@ -17,11 +17,11 @@ Package can be verified like this:
    - Use Chocolatey utility 'checksum.exe'
 
    v1 checksum32: AF7B8E60B4B54F5F85E6B207AC51926CB076AA4319B8E4C72E59B98C85818CAE
-   v2 checksum32: 80FEF4ECEE94F04942445292C4D44089FD0A02810D7E33158B893027CDAFD31A
+   v2 checksum32: F2EC36DAFFFF4B3C27985700A9ABE9936E1BD09031B2F30D2758BBAE7EBDC7DA
 
 Using Chocolatey AU:
 
-   Get-RemoteChecksum https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe
+   Get-RemoteChecksum https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe
 
 File 'license.txt' is obtained from:
    https://github.com/AutoHotkey/AutoHotkey/blob/df84a3e902b522db0756a7366bd9884c80fa17b6/license.txt
