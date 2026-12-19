@@ -4,7 +4,7 @@ $toolsPath = Split-Path $MyInvocation.MyCommand.Definition
 . $toolsPath\helpers.ps1
 
 $softwareName = 'Microsoft Visual Studio Code'
-$version = '1.151.0'
+$version = '1.151.1'
 if ($version -eq (Get-UninstallRegistryKey "$softwareName").DisplayVersion) {
   Write-Host "VS Code $version is already installed."
   return
@@ -16,11 +16,11 @@ Close-VSCode
 $packageArgs = @{
   packageName    = 'vscode.install'
   fileType       = 'exe'
-  url64bit       = 'https://update.code.visualstudio.com/1.151.0/win32-x64/stable'
+  url64bit       = 'https://update.code.visualstudio.com/1.151.1/win32-x64/stable'
 
   softwareName   = "$softwareName"
 
-  checksum64     = 'e679f09593b6cb65f278ba9d71a82731e650545e487bd554365961d3b907a044'
+  checksum64     = '1b9d5c767e96a95ac0353b98574635d33c7e90a0323e51bd4f896fa3277ac40b'
   checksumType64 = 'sha256'
 
   silentArgs     = '/verysilent /suppressmsgboxes /mergetasks="{0}" /log="{1}\install.log"' -f (Get-MergeTasks), (Get-PackageCacheLocation)
