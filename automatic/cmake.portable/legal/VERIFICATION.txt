@@ -7,15 +7,15 @@ location on <https://cmake.org/download/>
 and can be verified by doing the following:
 
 1. Download the following:
-  32-Bit software: <https://github.com/Kitware/CMake/releases/download/v4.4.6/cmake-4.4.6-windows-i386.zip>
-  64-Bit software: <https://github.com/Kitware/CMake/releases/download/v4.4.6/cmake-4.4.6-windows-x86_64.zip>
+  32-Bit software: <https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.zip>
+  64-Bit software: <https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum32: B99DA1ADC6F4A7E72504742F0550F24F5359DE38592B112A92F1B8FB711D5633
-  checksum64: FB1F767933B9A3C4676599457844ABBD8E02C2AD5D363ADB60883257836D9938
+  checksum32: 31752C2D7C7ECE0FD5BD3173517BB182733F029E16F1C6798E0DADF4A81EDC5F
+  checksum64: 146CB18047DB605762C0AC1297FC52236D6D03AC0B866A40BBD680534D96D01D
 
 The file 'LICENSE.txt' has been obtained from <https://gitlab.kitware.com/cmake/cmake/blob/master/Copyright.txt>
