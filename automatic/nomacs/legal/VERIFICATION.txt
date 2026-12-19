@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/nomacs/nomacs/releases/download/3.22.5/nomacs-setup-x64.msi
+   x64: https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-setup-x64.msi
 
    to download the installer.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 3BA0AF4CA851DE8497BC096DF835B262653346DB4C836C605F344F778D95CCF2
+   checksum64: C244FC9386447446CF7E82CD91E7F889A149A777EDD991DF2759FC7EA22687F3
 
 Using Chocolatey AU:
 

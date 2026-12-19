@@ -7,10 +7,10 @@ $parameters = Get-PackageParameters
 
 $packageArgs = @{
   packageName    = 'selenium-chromium-edge-driver'
-  url            = 'https://msedgedriver.microsoft.com/159.0.4402.70/edgedriver_win32.zip'
-  url64          = 'https://msedgedriver.microsoft.com/159.0.4402.70/edgedriver_win64.zip'
-  checksum       = '4c5169cb30ec0e1d0f1119092d7eb18fa1f10c69308e54f8817acf147d0e4fef'
-  checksum64     = 'edf23992bdac4c5c1e755436e338a47098830079e40d0fb3b645218b20ffac1f'
+  url            = 'https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_win32.zip'
+  url64          = 'https://msedgedriver.microsoft.com/159.0.4402.72/edgedriver_win64.zip'
+  checksum       = 'bd12774ac4bc781d74a7750d07c13d777bde72cd7bbff72b3ee8e8cf656ca80c'
+  checksum64     = '4e9a4be8ea9aa455c3558bba8c9cf436d1b5ce72a01747d542b9671c6ab5a54b'
   checksumType   = 'sha256'
   checksumType64 = 'sha256'
   unzipLocation  = $seleniumDir

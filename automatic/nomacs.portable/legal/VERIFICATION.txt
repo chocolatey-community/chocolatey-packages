@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/nomacs/nomacs/releases/download/3.22.5/nomacs-portable-win.zip
+   x64: https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-portable-win.zip
 
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 608E7222D838286227746D121E5A8B7B19711CF67959FB13DFE65C4A5BDE64E9
+   checksum64: D40B355DA246C1BBF99E62FC4F9A91BFEE5BB562CEDE9A7B31FCD869FD5F9AE0
