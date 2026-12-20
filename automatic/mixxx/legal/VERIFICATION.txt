@@ -8,7 +8,7 @@ Package can be verified like this:
 1. Go to <https://www.mixxx.org/download>
 
    x32: No longer being provided
-   x64: https://downloads.mixxx.org/releases/2.5.6/mixxx-2.5.6-win64.msi
+   x64: https://downloads.mixxx.org/releases/2.5.7/mixxx-2.5.7-win64.msi
 
    to download the installer.
 
@@ -16,7 +16,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 0D1F01A1F5C2E4D4180CD462E60365D0230B405808E7BD2B6625B62A53A29C72
+   checksum64: 48C27CC2724134E52F76384AFB50DAA69C91CDC0C27668B3B7E222CB5CE0FE26
 
 File 'license.txt' is obtained from:
    https://www.gnu.org/licenses/gpl-2.0.html
