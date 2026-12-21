@@ -24,8 +24,8 @@ New-Item $iniFile -type file -force -value $iniContent
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  file           = "$toolsPath\mp3tag-v3.37.1-setup.exe"
-  file64         = "$toolsPath\mp3tag-v3.37.1-x64-setup.exe"
+  file           = "$toolsPath\mp3tag-v3.37.2-setup.exe"
+  file64         = "$toolsPath\mp3tag-v3.37.2-x64-setup.exe"
   silentArgs     = "/S"
   validExitCodes = @(0)
 }
