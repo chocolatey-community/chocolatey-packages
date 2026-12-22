@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://cdn.atomisystems.com/apdownloads/ActivePresenter_v10.7.0_setup.exe
+   x32: https://cdn.atomisystems.com/apdownloads/ActivePresenter_v10.7.1_setup.exe
 
    to download the installer.
 
@@ -15,8 +15,8 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: D9158F4B50748D9F355BD76A7F80B650B8E524AA8DAAEA565E228E601C416350
+   checksum32: 843F6DB3D19B2DAD3CB07C951B879ED0A261B09CB8B697C6994B9EC794671D29
 
 Using Chocolatey AU:
 
-   Get-RemoteChecksum https://cdn.atomisystems.com/apdownloads/ActivePresenter_v10.7.0_setup.exe
+   Get-RemoteChecksum https://cdn.atomisystems.com/apdownloads/ActivePresenter_v10.7.1_setup.exe

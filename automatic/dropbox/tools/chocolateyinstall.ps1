@@ -4,7 +4,7 @@ if (!$PSScriptRoot) {
 }
 . "$PSScriptRoot\helper.ps1"
 
-$version = '283.4.6250'
+$version = '284.3.5285'
 
 if (!(IsVersionAlreadyInstalled $version)) {
   $stop_dropbox = if (Get-Process -Name Dropbox -ErrorAction SilentlyContinue) { $false } else { $true }
@@ -13,10 +13,10 @@ if (!(IsVersionAlreadyInstalled $version)) {
   $packageArgs = @{
     packageName    = $env:ChocolateyPackageName
     softwareName   = "Dropbox"
-    url            = 'https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20283.4.6250%20Offline%20Installer.x86.exe'
-    url64          = 'https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20283.4.6250%20Offline%20Installer.x64.exe'
-    checksum       = '398ade29fdabf7be8d495c424f222f670234b1b6104c5c7fc11b4fdf4ed718b0'
-    checksum64     = '7ec9231e8823aafebab362f5eb37bcdf7f5a79ae0183be0c8a1d442083c3f954'
+    url            = 'https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20284.3.5285%20Offline%20Installer.x86.exe'
+    url64          = 'https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20284.3.5285%20Offline%20Installer.x64.exe'
+    checksum       = 'b2215bae351f5a7481846273c2fa514cb570ba420c9019d8393cc6da031f53fb'
+    checksum64     = 'e23022d928a4254cd864e0a6bf23559e4870c330837beffb4b1e003396bcbbc7'
     fileType       = 'exe'
     checksumType   = 'sha256'
     checksumType64 = 'sha256'
