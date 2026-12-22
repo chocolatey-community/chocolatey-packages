@@ -3,14 +3,14 @@
 $packageArgs = @{
   packageName   = 'palemoon'
   fileType      = 'exe'
-  url           = 'https://rm-eu.palemoon.org/release/palemoon-35.1.0.win32.installer.exe'
-  url64         = 'https://rm-eu.palemoon.org/release/palemoon-35.1.0.win64.installer.exe'
+  url           = 'https://rm-eu.palemoon.org/release/palemoon-35.1.1.win32.installer.exe'
+  url64         = 'https://rm-eu.palemoon.org/release/palemoon-35.1.1.win64.installer.exe'
 
   softwareName  = 'Pale Moon*'
 
-  checksum      = '82b640e64eb6bb987cde7a34692693e83c0ad21c25d3e5624294ebd72db04638'
+  checksum      = 'b8c9f03bf4d3410bb0e2af48f750f7d38406c7d4ef8edbcb746e84d816aa59cd'
   checksumType  = 'sha256'
-  checksum64    = 'e56f3697d8b7d7bed3f7821aad52b512e82eaa328013ce252ef2e4dfd745ed07'
+  checksum64    = 'e6643ffb5d947f17388daa06b4a093ac43e0af88ad3799dc4294a3f74469475c'
   checksumType64= 'sha256'
 
   silentArgs    = "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-"

@@ -11,17 +11,17 @@ $parameters += if ($pp.NoTaskbarShortcut) { " /pintotaskbar=0"; Write-Host "Oper
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url            = 'https://get.geo.opera.com/pub/opera/desktop/142.0.6098.45/win/Opera_142.0.6098.45_Setup.exe'
-  url64          = 'https://get.geo.opera.com/pub/opera/desktop/142.0.6098.45/win/Opera_142.0.6098.45_Setup_x64.exe'
-  checksum       = '970b1d0b4226d4df85398f096de25f01987f1983cb25842090426567b835f018'
-  checksum64     = '12b108b1a5de07219cb82acd012973f998637180b1e8c5534cb60ae47a6059fc'
+  url            = 'https://get.geo.opera.com/pub/opera/desktop/142.0.6098.63/win/Opera_142.0.6098.63_Setup.exe'
+  url64          = 'https://get.geo.opera.com/pub/opera/desktop/142.0.6098.63/win/Opera_142.0.6098.63_Setup_x64.exe'
+  checksum       = '02617788a44a896ef0582428c868e32b2874f436a0bd632e03bb6c29c0facfed'
+  checksum64     = 'c23c35d10b1b41713309a02b00fc8de4c4acef3a58891579cbdb81ef7b5bef2a'
   checksumType   = 'sha256'
   checksumType64 = 'sha256'
   silentArgs     = '/install /silent /launchopera=0 /setdefaultbrowser=0 /allusers=1' + $parameters
   validExitCodes = @(0)
 }
 
-$version = '142.0.6098.45'
+$version = '142.0.6098.63'
 if (!$Env:ChocolateyForce -and (IsVersionAlreadyInstalled $version)) {
   Write-Output "Opera $version is already installed. Skipping download and installation."
 }
