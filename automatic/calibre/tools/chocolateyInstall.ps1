@@ -9,7 +9,7 @@ $packageArgs = @{
   checksum64     = '7cf0b104dc427adebd89284b6d3324da687be29a14a956ec734c14557d9d682c'
   checksumType64 = 'sha256'
   softwareName   = 'calibre*'
-  silentArgs     = '/quiet'
+  silentArgs     = '/quiet /norestart'
   validExitCodes = @(0, 3010, 1641)
 }
 
