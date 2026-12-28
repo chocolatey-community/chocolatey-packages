@@ -10,7 +10,7 @@ $packageArgs = @{
   softwareName   = 'VSDC Free Video Editor*'
   silentArgs     = "/VERYSILENT /NORESTART /SUPPRESSMSGBOXES /SP- /LOG=`"$($env:TEMP)\$($env:chocolateyPackageName).$($env:chocolateyPackageVersion).InnoInstall.log`""
   validExitCodes = @(0)
-  checksum       = '101B39A602C355D1DABBCEB51F001E35BF2E017E201346164A52AFDDA23DC48B'
+  checksum       = 'F2519D2149C97D556D28CC73C5281280640C7B6512F013FE67AAE0C6CF5E5CF6'
   checksumType   = 'sha256'
 }
 

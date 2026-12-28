@@ -14,6 +14,6 @@ and can be verified by doing the following:
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum64: 0E7166A7C14F57DEA826F98018054A73BF321BFFB2D7F68FFAF8716BE2717947
+  checksum64: 53A97E34E51B3E8F4D0FC980ABBBEA73F55846BF16A11C56D6946B254CA97249
 
 The file 'LICENSE.txt' has been obtained from <http://www.videosoftdev.com/terms-and-conditions>
