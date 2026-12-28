@@ -6,13 +6,13 @@ The embedded software have been downloaded from the listed download
 location on <https://www.clementine-player.org/downloads>
 and can be verified by doing the following:
 
-1. Download the following <https://github.com/clementine-player/Clementine/releases/download/1.4.11/ClementineSetup-1.4.11.exe>
+1. Download the following <https://github.com/clementine-player/Clementine/releases/download/1.4.12/ClementineSetup-1.4.12.exe>
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksum type: sha256
-  checksum: 0FEFFD55819144CE2C136784113FF78733A3D94872719FED20414F10E4FB8EDF
+  checksum: 4AA4085652A904586FB3090542A1C69ECDF64D1667FFB9E32DA8AE92DFE30DC2
 
 The file 'LICENSE.txt' has been obtained from <https://github.com/clementine-player/Clementine/blob/94a9ed024d3859793618152ea559a168bbcbb5e2/COPYING>

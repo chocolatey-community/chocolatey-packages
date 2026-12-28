@@ -2,7 +2,7 @@
 
 $toolsPath = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$filePath = "$toolsPath\ClementineSetup-1.4.11.exe"
+$filePath = "$toolsPath\ClementineSetup-1.4.12.exe"
 $packageName = 'clementine'
 
 $packageArgs = @{
