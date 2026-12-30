@@ -6,14 +6,14 @@ The installer has been downloaded from their official download link listed on <h
 and can be verified like this:
 
 1. Download the following installers:
-  32-Bit: <https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe>
-  64-Bit: <https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe>
+  32-Bit: <https://github.com/ip7z/7zip/releases/download/26.07/7z2607.exe>
+  64-Bit: <https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe>
 2. You can use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: sha256
-  checksum32: 5E38F80C3752DE43887E7A99AD10668C14BF64DCC929A636510B54616EA7DEC7
-  checksum64: 9B697F65ECC2D9B0152F5EE96D72DDE522A7827690349D9307935DACF40F42EC
+  checksum32: 7C6D5EF34280B52054B140A7879556BB355E409CA78614F5F93069B2BFE73506
+  checksum64: 8E060D5A418D7F546BFE731676C8ECCF7955F529F17B15A33BF4059200C37E49
 
 File 'LICENSE.txt' is obtained from <http://www.7-zip.org/license.txt>
