@@ -21,7 +21,7 @@ function global:au_SearchReplace {
 function global:au_GetLatest {
   $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
 
-  $re    = 'qbittorrent-(?<version>[\d\.]+)\/'
+  $re    = '^/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-(?<version>[\d\.]+)/$'
   $releasesUrl  = $download_page.links | Where-Object href -Match $re | Select-Object -First 1 -ExpandProperty href | ForEach-Object { $domain + $_ }
   $version = $Matches['version']
 
