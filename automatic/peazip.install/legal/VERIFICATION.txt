@@ -6,15 +6,15 @@ The installer has been downloaded from the alternative GitHub mirror listed on <
 and can be verified like this:
 
 1. Download the following installers:
-  32-Bit: <https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe>
-  64-Bit: <https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe>
+  32-Bit: <https://github.com/peazip/PeaZip/releases/download/11.6.0/peazip-11.6.0.WINDOWS.exe>
+  64-Bit: <https://github.com/peazip/PeaZip/releases/download/11.6.0/peazip-11.6.0.WIN64.exe>
 2. You can use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: sha256
-  checksum32: 154813D15262BC9466904B65D1ED4B58B674F45C4D3552C8708F006756692F73
-  checksum64: 78AEFF4D2C918A6762FB02DF70AE3ADFA1D26BEE35C179B2C8092DAA154A3CE3
+  checksum32: 35D63ADB220D82CD47FB10E4188853613FF6534794013B99A630871A0D1393A9
+  checksum64: CE689AF99D620F8CAB8137852AFF00BA62E8E5A4026489598515EE5EF6C4366C
 
 The included 'LICENSE.txt' file have been obtained from <https://www.gnu.org/licenses/lgpl-3.0.txt>
 and should be the correct license as mentioned on their project page <http://peazip.org/peazip-tos-privacy.html>.
